@@ -10,7 +10,7 @@
    - การนำเสอนผลงาน
 
 ---
-![image](/NSC%202023%20Game/img/poster.png"poster")
+![image](./img/poster.png "poster")
 ---
 - ขั้นตอนการเปิด เกม
 ![image](img/run.png)
