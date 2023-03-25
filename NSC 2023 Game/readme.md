@@ -10,9 +10,9 @@
    - การนำเสอนผลงาน
 
 ---
-![image](/img/RMUTL%20NSC%20Poster%202023.png "poster")
+![image](/NSC%202023%20Game/img/poster.png"poster")
 ---
-- ขั้นตอนการเปิด เกม  
+- ขั้นตอนการเปิด เกม
 ![image](img/run.png)
 - หน้าหลักของเกม 
 ![image](img/home.png)
