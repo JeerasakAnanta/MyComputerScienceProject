@@ -26,17 +26,18 @@ int sensorValue = 0;  // ค่าของการรับค่าที่�
 void displayLCD(float t, float h) {
   lcd.clear();
   lcd.setCursor(0, 0);
-  lcd.print("Tem = ");
-  lcd.setCursor(6, 0);
+  lcd.print("T = ");
+  lcd.setCursor(4, 0);
   lcd.print(t);
-  lcd.print(" \xDF"
+  lcd.print("\xDF"
             "C");
   lcd.setCursor(0, 1);
-  lcd.print("Hum = ");
-  lcd.setCursor(6, 1);
+  lcd.print("H = ");
+  lcd.setCursor(4, 1);
   lcd.print(h);
-
   lcd.print("%");
+
+  lcd.setCursor(11, 1);
   lcd.print("S=");
   lcd.print(sensorValue);
 }
