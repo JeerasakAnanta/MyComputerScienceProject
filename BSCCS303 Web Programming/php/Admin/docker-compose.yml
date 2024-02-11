@@ -1,0 +1,21 @@
+version: '3'
+
+services:
+  webserver:
+    image: php:apache
+    ports:
+      - "8080:80"
+    volumes:
+      - ./your/web/app:/var/www/html
+
+  mysql:
+    image: mysql:latest
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: your_database_name
+      MYSQL_USER: root
+      MYSQL_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql
