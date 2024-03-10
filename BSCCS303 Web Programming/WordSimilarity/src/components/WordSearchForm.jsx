@@ -42,7 +42,7 @@ const WordSearchForm = () => {
         "https://api.aiforthai.in.th/thaiwordsim",
         {
           headers: {
-            Apikey: "ug0JJs3Q5spfelgPaBjcxXpbPH4gxJdL",
+            Apikey: "<YOU-API-KEY>",
             "Content-Type": "application/x-www-form-urlencoded",
           },
           params: {
